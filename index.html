@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Professional Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <span class="brand-initial">NE</span>
+                <span class="brand-text">Portfolio</span>
+            </div>
+            <button class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About Me</a></li>
+                <li><a href="#internship" class="nav-link">Internship</a></li>
+                <li><a href="#works" class="nav-link">Sample Works</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Home/Landing Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-image">
+                <img src="profile-photo.jpg" alt="Professional Photo" class="profile-img">
+            </div>
+            <div class="hero-text">
+                <h1 class="hero-title">Hi, I'm <span class="highlight">Nhel John B. Evangelista</span></h1>
+                <p class="hero-subtitle">
+                    <i class="fas fa-graduation-cap"></i> Bachelor of Science in Information Technology <br>
+                    <i class="fas fa-user-graduate"></i> 4th Year Student
+                </p>
+                <p class="hero-description">
+                    Welcome to my professional portfolio. I'm passionate about [your field/interests] 
+                    and eager to apply my skills in real-world scenarios.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#about" class="btn btn-primary">Learn More</a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-intro">
+                    <h3>Professional Summary</h3>
+                    <p>
+                        A dedicated and motivated [Your Course] student with a strong foundation in 
+                        [relevant areas]. Committed to continuous learning and professional development 
+                        through hands-on experience and academic excellence.
+                    </p>
+                </div>
+
+                <div class="skills-section">
+                    <h3><i class="fas fa-tools"></i> Skills Summary</h3>
+                    <div class="skills-grid">
+                        <div class="skill-category">
+                            <h4><i class="fas fa-comments"></i> Communication Skills</h4>
+                            <ul class="skill-list">
+                                <li>Effective written and verbal communication</li>
+                                <li>Active listening and collaboration</li>
+                                <li>Presentation and public speaking</li>
+                                <li>Professional email and documentation</li>
+                            </ul>
+                        </div>
+
+                        <div class="skill-category">
+                            <h4><i class="fas fa-lightbulb"></i> Problem-Solving Skills</h4>
+                            <ul class="skill-list">
+                                <li>Critical thinking and analysis</li>
+                                <li>Creative solution development</li>
+                                <li>Research and investigation</li>
+                                <li>Adaptability and flexibility</li>
+                            </ul>
+                        </div>
+
+                        <div class="skill-category">
+                            <h4><i class="fas fa-laptop-code"></i> Technical Proficiencies</h4>
+                            <ul class="skill-list">
+                                <li>Programming: [e.g., Python, Java, JavaScript]</li>
+                                <li>Tools: [e.g., Git, VS Code, MS Office]</li>
+                                <li>Frameworks: [e.g., React, Node.js, Django]</li>
+                                <li>Other: [e.g., Database Management, Testing]</li>
+                            </ul>
+                        </div>
+
+                        <div class="skill-category">
+                            <h4><i class="fas fa-users"></i> Soft Skills</h4>
+                            <ul class="skill-list">
+                                <li>Time management and organization</li>
+                                <li>Teamwork and collaboration</li>
+                                <li>Leadership and initiative</li>
+                                <li>Attention to detail</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="resume-section">
+                    <h3><i class="fas fa-file-pdf"></i> Resume / CV</h3>
+                    <div class="resume-card">
+                        <div class="resume-icon">
+                            <i class="fas fa-file-download"></i>
+                        </div>
+                        <div class="resume-text">
+                            <h4>Download My Resume</h4>
+                            <p>View my complete professional resume and academic background</p>
+                        </div>
+                        <a href="resume.pdf" class="btn btn-primary" download>
+                            <i class="fas fa-download"></i> Download PDF
+                        </a>
+                    </div>
+                    <p class="resume-note">
+                        <i class="fas fa-info-circle"></i> 
+                        Last updated: [Date]
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Internship Information Section -->
+    <section id="internship" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">Internship Experience</h2>
+            <div class="internship-content">
+                <div class="company-card">
+                    <div class="company-header">
+                        <div class="company-logo">
+                            <i class="fas fa-building"></i>
+                        </div>
+                        <div class="company-info">
+                            <h3>[Company/Organization Name]</h3>
+                            <p class="company-meta">
+                                <i class="fas fa-map-marker-alt"></i> [Location] | 
+                                <i class="fas fa-calendar"></i> [Start Date] - [End Date]
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="company-details">
+                        <div class="detail-section">
+                            <h4><i class="fas fa-info-circle"></i> About the Organization</h4>
+                            <p>
+                                [Brief description of the company/organization, its industry, 
+                                mission, and what they do. For example: "A leading technology 
+                                company specializing in software development and IT solutions 
+                                for businesses across various sectors."]
+                            </p>
+                        </div>
+
+                        <div class="detail-section">
+                            <h4><i class="fas fa-briefcase"></i> Position</h4>
+                            <p class="position-title">[Your Position/Role Title]</p>
+                        </div>
+
+                        <div class="detail-section">
+                            <h4><i class="fas fa-tasks"></i> Job Description & Assigned Tasks</h4>
+                            <ul class="tasks-list">
+                                <li>
+                                    <i class="fas fa-check-circle"></i>
+                                    <strong>Data Collection:</strong> Gathered and organized relevant data from various sources to support organizational operations and decision-making processes
+                                </li>
+                                <li>
+                                    <i class="fas fa-check-circle"></i>
+                                    <strong>Database Management:</strong> Created and maintained comprehensive Google Sheet databases for efficient data storage, tracking, and accessibility
+                                </li>
+                                <li>
+                                    <i class="fas fa-check-circle"></i>
+                                    <strong>Document Tracking System:</strong> Developed and implemented a Document Tracking System to streamline document management and improve workflow efficiency
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="detail-section">
+                            <h4><i class="fas fa-star"></i> Key Learnings & Achievements</h4>
+                            <ul class="achievements-list">
+                                <li>[Key learning or achievement from your internship]</li>
+                                <li>[Another important skill or knowledge gained]</li>
+                                <li>[Significant accomplishment or contribution]</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sample Works/Outputs Section -->
+    <section id="works" class="section">
+        <div class="container">
+            <h2 class="section-title">Sample Works & Outputs</h2>
+            <p class="section-subtitle">
+                A showcase of my work and accomplishments during the internship
+            </p>
+
+            <div class="works-grid">
+                <!-- Work Item 1 -->
+                <div class="work-card">
+                    <div class="work-image">
+                        <img src="work-placeholder-1.jpg" alt="Work Sample 1">
+                        <div class="work-overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                    <div class="work-content">
+                        <h3 class="work-title">[Project/Task Title 1]</h3>
+                        <p class="work-category">
+                            <i class="fas fa-tag"></i> [Category, e.g., Report, Design, Code]
+                        </p>
+                        <p class="work-description">
+                            [Brief description of the work/output. If permission was granted, 
+                            describe what you created. If not, mention: "Task completed: 
+                            [general description without sensitive details]"]
+                        </p>
+                        <div class="work-tags">
+                            <span class="tag">[Skill/Tool Used]</span>
+                            <span class="tag">[Skill/Tool Used]</span>
+                        </div>
+                        <!-- Uncomment if you have permission to show the work -->
+                        <!-- <a href="#" class="work-link">View Details <i class="fas fa-arrow-right"></i></a> -->
+                    </div>
+                </div>
+
+                <!-- Work Item 2 -->
+                <div class="work-card">
+                    <div class="work-image">
+                        <img src="work-placeholder-2.jpg" alt="Work Sample 2">
+                        <div class="work-overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                    <div class="work-content">
+                        <h3 class="work-title">[Project/Task Title 2]</h3>
+                        <p class="work-category">
+                            <i class="fas fa-tag"></i> [Category]
+                        </p>
+                        <p class="work-description">
+                            [Description of second work sample or task completed]
+                        </p>
+                        <div class="work-tags">
+                            <span class="tag">[Skill/Tool Used]</span>
+                            <span class="tag">[Skill/Tool Used]</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Work Item 3 -->
+                <div class="work-card">
+                    <div class="work-image">
+                        <img src="work-placeholder-3.jpg" alt="Work Sample 3">
+                        <div class="work-overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                    <div class="work-content">
+                        <h3 class="work-title">[Project/Task Title 3]</h3>
+                        <p class="work-category">
+                            <i class="fas fa-tag"></i> [Category]
+                        </p>
+                        <p class="work-description">
+                            [Description of third work sample or task completed]
+                        </p>
+                        <div class="work-tags">
+                            <span class="tag">[Skill/Tool Used]</span>
+                            <span class="tag">[Skill/Tool Used]</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Work Item 4 -->
+                <div class="work-card">
+                    <div class="work-image">
+                        <img src="work-placeholder-4.jpg" alt="Work Sample 4">
+                        <div class="work-overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                    <div class="work-content">
+                        <h3 class="work-title">[Project/Task Title 4]</h3>
+                        <p class="work-category">
+                            <i class="fas fa-tag"></i> [Category]
+                        </p>
+                        <p class="work-description">
+                            [Description of fourth work sample or task completed]
+                        </p>
+                        <div class="work-tags">
+                            <span class="tag">[Skill/Tool Used]</span>
+                            <span class="tag">[Skill/Tool Used]</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="permission-note">
+                <i class="fas fa-shield-alt"></i>
+                <p>
+                    <strong>Note on Confidentiality:</strong> All work samples displayed have been 
+                    approved by my internship supervisor. Some details have been modified or 
+                    generalized to protect proprietary information.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="section-subtitle">
+                I'd love to hear from you! Feel free to reach out for opportunities or collaborations.
+            </p>
+
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <a href="mailto:evangelista.nheljohn@gmail.com">evangelista.nheljohn@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+63 968 424 0313</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Block 1 Lot 12 J.E FAMA Compound, Gen. T. De Leon, Valenzuela City</p>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <h4>Connect With Me</h4>
+                        <div class="social-icons">
+                            <a href="https://www.linkedin.com/in/evangelista-nhel-john-b-a6a8b9389" target="_blank" title="LinkedIn">
+                                <i class="fab fa-linkedin"></i>
+                            </a>
+                            <a href="https://github.com/Winter128-ops" target="_blank" title="GitHub">
+                                <i class="fab fa-github"></i>
+                            </a>
+                            <a href="https://www.facebook.com/lucky.barroa" target="_blank" title="Facebook">
+                                <i class="fab fa-facebook"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-container">
+                    <h3>Send Me a Message</h3>
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">
+                                <i class="fas fa-user"></i> Full Name
+                            </label>
+                            <input type="text" id="name" name="name" required placeholder="Enter your name">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">
+                                <i class="fas fa-envelope"></i> Email Address
+                            </label>
+                            <input type="email" id="email" name="email" required placeholder="Enter your email">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">
+                                <i class="fas fa-tag"></i> Subject
+                            </label>
+                            <input type="text" id="subject" name="subject" required placeholder="What's this about?">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">
+                                <i class="fas fa-comment"></i> Message
+                            </label>
+                            <textarea id="message" name="message" rows="5" required placeholder="Write your message here..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block">
+                            <i class="fas fa-paper-plane"></i> Send Message
+                        </button>
+                    </form>
+                    <div id="formMessage" class="form-message"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2026 Nhel John B. Evangelista. All rights reserved.</p>
+                <p>Built with <i class="fas fa-heart"></i> for my professional portfolio</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
