@@ -513,25 +513,27 @@ body {
 .resume-card:hover .pdf-preview {
     opacity: 1;
     visibility: visible;
-    transform: translateY(0);
+    transform: translate(-50%, -50%) scale(1);
+    pointer-events: auto;
 }
 
 .pdf-preview {
-    position: absolute;
-    top: calc(100% + 1rem);
+    position: fixed;
+    top: 50%;
     left: 50%;
-    transform: translateX(-50%) translateY(-10px);
+    transform: translate(-50%, -50%) scale(0.95);
     width: 600px;
     height: 800px;
     background: var(--white);
     border-radius: 15px;
-    box-shadow: var(--shadow-xl);
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.3);
     opacity: 0;
     visibility: hidden;
     transition: var(--transition);
-    z-index: 9999;
+    z-index: 99999;
     overflow: hidden;
     border: 2px solid var(--primary-color);
+    pointer-events: none;
 }
 
 .pdf-preview iframe {
